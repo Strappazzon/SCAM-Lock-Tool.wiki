@@ -1,5 +1,3 @@
-# How to replace syskey
-
 <img align="right" src="https://github.com/Strappazzon/SCAM-Lock-Tool/blob/master/.github/images/file_permissions.png?raw=true" alt="syskey permissions"></img>
 
 Replacing a system file is not as easy as a copy and paste, you need to take ownership over the file. To do so:
